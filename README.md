@@ -4,6 +4,8 @@ MaybeMovies lets users browse movies, maintain a watchlist, and track watched mo
 
 This project was built by Team 6 as part of a school assignment at Chas Academy: Douglas, Isak, Ernest, Adam and Daniil.
 
+MY MAIN RESPONSIBILITY WAS THE WATCHED PAGE - UI, FETCH API, CONFIRM BOX FOR REMOVING MOVIE, DOUGLAS
+
 ## Main features
 
 ### Browse Movies
